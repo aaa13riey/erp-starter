@@ -16,8 +16,13 @@ Route::get('/products/search', [ProductController::class, 'search']);
 
 Route::get('/products/filter-stock', [ProductController::class, 'filterStock']);
 
+Route::get('/products/max-price', [ProductController::class, 'maxPrice']);
+
+Route::get('/products/min-stock', [ProductController::class, 'minStock']);
+
 Route::get('/products/{id}', [ProductController::class, 'show']);
 
 Route::get('/customers', [CustomerController::class, 'index']);
 
 Route::get('/transactions', [TransactionController::class, 'index']);
+
